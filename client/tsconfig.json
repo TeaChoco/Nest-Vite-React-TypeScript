@@ -1,0 +1,17 @@
+{
+    "compilerOptions": {
+        "module": "preserve",
+        "moduleResolution": "bundler",
+        "jsx": "react-jsx",
+        "target": "ES2023",
+        "strict": true,
+        "skipLibCheck": true,
+        "esModuleInterop": true,
+        "isolatedModules": true,
+        "noEmit": true,
+        "paths": {
+            "~/*": ["./src/*"]
+        }
+    },
+    "include": ["src"]
+}
