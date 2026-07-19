@@ -11,7 +11,7 @@ export class RegisterDto {
         example: 'John Doe',
         description: 'Display name',
     })
-    readonly name: string;
+    readonly name!: string;
 
     @IsEmail()
     @ApiProperty({
@@ -20,7 +20,7 @@ export class RegisterDto {
         example: 'test@gmail.com',
         description: 'Email address',
     })
-    readonly email: string;
+    readonly email!: string;
 
     @IsString()
     @MinLength(6)
@@ -30,5 +30,5 @@ export class RegisterDto {
         example: 'password',
         description: 'Password (min 6 characters)',
     })
-    readonly password: string;
+    readonly password!: string;
 }

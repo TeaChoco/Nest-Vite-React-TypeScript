@@ -12,16 +12,29 @@
         "description": "A production-ready full-stack SSR template with NestJS, Vite, React 19, TypeScript, Tailwind CSS 4, i18n, Socket.io, MongoDB, and Zustand — all pre-configured and ready to go.",
         "features": "Features",
         "get_started": "Get Started",
-        "view_source": "View Source"
+        "view_source": "View Source",
+        "view_api": "API Docs"
     },
     "features": {
-        "ssr": {
-            "title": "Server-Side Rendering",
-            "description": "Pre-rendered HTML for fast first paint, SEO, and improved performance with streaming support."
+        "nest": {
+            "title": "NestJS Backend",
+            "description": "Modular, scalable server architecture with dependency injection, decorators, and a powerful CLI."
         },
-        "routing": {
-            "title": "Client-Side Routing",
-            "description": "React Router with SSR-compatible StaticRouter and BrowserRouter for seamless navigation."
+        "ssr": {
+            "title": "Vite SSR",
+            "description": "Server-side rendering with Vite in middleware mode, StaticRouter for initial HTML, and hydrateRoot on the client."
+        },
+        "database": {
+            "title": "MongoDB + Mongoose",
+            "description": "NoSQL database with Mongoose ODM for schema validation, queries, and real-time data persistence."
+        },
+        "auth": {
+            "title": "Authentication",
+            "description": "Secure auth with Passport.js supporting JWT, local, and Google OAuth strategies with cookie-based sessions."
+        },
+        "socket": {
+            "title": "Socket.io",
+            "description": "Real-time bidirectional event-based communication with NestJS Gateway integration and automatic reconnection."
         },
         "i18n": {
             "title": "Internationalization",
@@ -31,13 +44,13 @@
             "title": "Theme System",
             "description": "Dark/Light theme with Zustand persistence, cookie sync, and SSR-compatible class toggling."
         },
-        "socket": {
-            "title": "Socket.io",
-            "description": "Real-time bidirectional event-based communication with automatic reconnection support."
+        "swagger": {
+            "title": "Swagger API Docs",
+            "description": "Auto-generated interactive API documentation with Swagger UI and multiple theme options."
         },
-        "state": {
-            "title": "State Management",
-            "description": "Zustand stores with persist middleware for theme, auth, and socket state management."
+        "typescript": {
+            "title": "TypeScript",
+            "description": "End-to-end type safety across client and server with shared types, DTOs, and strict compiler options."
         }
     },
     "about": {

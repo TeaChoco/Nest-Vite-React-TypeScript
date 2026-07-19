@@ -16,9 +16,10 @@ import {
     NotFoundException,
 } from '@nestjs/common';
 import { ApiTags } from '@nestjs/swagger';
+import { ImgService } from './img.service';
 import type { Auth } from '../../types/auth';
 import type { Request, Response } from 'express';
-import { ImgService } from './img.service';
+import type { MulterFile } from '../../types/multer';
 import type { UpdateImgDto } from './dto/update-img.dto';
 import { FileInterceptor } from '@nestjs/platform-express';
 import type { ResponseImgDto } from './dto/response-img.dto';
@@ -34,7 +35,7 @@ export class ImgController {
     @Post()
     @UseGuards(UserAuthGuard)
     @UseInterceptors(FileInterceptor('file'))
-    async create(@Req() req: Request, @UploadedFile() file: Express.Multer.File) {
+    async create(@Req() req: Request, @UploadedFile() file: MulterFile) {
         const user = req.user as Auth;
         this.logger.log(file);
         return this.imgService.create(user, file);
@@ -63,7 +64,7 @@ export class ImgController {
         @Req() req: Request,
         @Param('id') id: string,
         @Body() data: UpdateImgDto,
-        @UploadedFile() file?: Express.Multer.File,
+        @UploadedFile() file?: MulterFile,
     ) {
         const user = req.user as Auth;
         return this.imgService.update(user, id, data, file);

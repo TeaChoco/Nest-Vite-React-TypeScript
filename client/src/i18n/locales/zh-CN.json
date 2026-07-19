@@ -12,32 +12,45 @@
         "description": "一个生产就绪的全栈 SSR 模板，集成了 NestJS、Vite、React 19、TypeScript、Tailwind CSS 4、i18n、Socket.io、MongoDB 和 Zustand — 全部预配置完毕，开箱即用。",
         "features": "主要特性",
         "get_started": "开始使用",
-        "view_source": "查看源码"
+        "view_source": "查看源码",
+        "view_api": "API 文档"
     },
     "features": {
-        "performance": {
-            "title": "React Router 7 SSR",
-            "description": "提供完整的服务端渲染 (SSR) 支持，集成了数据加载、布局引擎以及路由类型生成。"
+        "nest": {
+            "title": "NestJS 后端",
+            "description": "模块化、可扩展的服务器架构，支持依赖注入、装饰器和强大的 CLI。"
         },
-        "routing": {
-            "title": "路由与布局",
-            "description": "嵌套布局，动态的 ':lang' 本地化路由片段，以及客户端/服务端的生命周期包装器。"
+        "ssr": {
+            "title": "Vite SSR",
+            "description": "使用 Vite 中间件模式进行服务端渲染，StaticRouter 生成初始 HTML，客户端由 hydrateRoot 接管。"
         },
-        "i18n": {
-            "title": "i18n URL 路由",
-            "description": "基于区域设置的路由切换和检测 (/en-US, /th-TH, /ja-JP)，利用了强大的 i18next 工具包。"
+        "database": {
+            "title": "MongoDB + Mongoose",
+            "description": "使用 Mongoose ODM 的 NoSQL 数据库，提供模式验证、查询和实时数据持久化。"
         },
-        "theme": {
-            "title": "Tailwind CSS 4 与主题",
-            "description": "利用 Tailwind v4 CSS 变量和脱水 (Hydrated) 的 Zustand 状态实现现代的深色/浅色主题切换。"
+        "auth": {
+            "title": "认证",
+            "description": "使用 Passport.js 的安全认证，支持 JWT、本地和 Google OAuth 策略以及基于 Cookie 的会话。"
         },
         "socket": {
-            "title": "实时 Socket.io",
-            "description": "双向的实时客户端-服务端事件通信，可显示在线人数和实时的 Socket 状态。"
+            "title": "Socket.io",
+            "description": "支持 NestJS Gateway 集成和自动重连的实时双向事件通信。"
         },
-        "state": {
-            "title": "Zustand 与 3D 图形",
-            "description": "轻量级的全局状态管理器，结合 React Three Fiber 实现响应式 WebGL 3D 场景。"
+        "i18n": {
+            "title": "国际化",
+            "description": "基于 i18next 的多语言支持，Cookie 检测和服务端语言渲染。"
+        },
+        "theme": {
+            "title": "主题系统",
+            "description": "支持 Zustand 持久化、Cookie 同步和 SSR 兼容的深色/浅色主题切换。"
+        },
+        "swagger": {
+            "title": "Swagger API 文档",
+            "description": "使用 Swagger UI 自动生成的交互式 API 文档，支持多种主题。"
+        },
+        "typescript": {
+            "title": "TypeScript",
+            "description": "通过共享类型、DTO 和严格的编译器选项，在客户端和服务器之间实现端到端的类型安全。"
         }
     },
     "about": {

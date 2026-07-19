@@ -30,7 +30,7 @@ export class UserService {
                 googleId: user.googleId,
                 email: user.email,
                 name: user.name,
-                picture: user.picture,
+                avatar: user.avatar,
                 role: user.role,
                 expiresAt: expiresAt,
                 createdAt: new Date(String(user.createdAt)),

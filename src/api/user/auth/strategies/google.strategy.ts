@@ -65,7 +65,7 @@ export class GoogleStrategy extends PassportStrategy(Strategy, 'google') {
             googleId: id,
             email: emails[0].value,
             name: displayName,
-            picture: photos[0]?.value ?? _json?.picture ?? '',
+            avatar: photos[0]?.value ?? _json?.avatar ?? '',
             role: Role.USER,
             expiresAt: Date.now() + 3600 * 1000,
             lastLoginAt: Date.now(),

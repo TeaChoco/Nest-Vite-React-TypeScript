@@ -2,6 +2,7 @@
 import { useTranslation } from 'react-i18next';
 import type { IconType } from 'react-icons/lib';
 import { FaGithub, FaBook, FaRocket } from 'react-icons/fa';
+import { SiNestjs } from 'react-icons/si';
 
 function FooterLink({
     href,
@@ -41,12 +42,15 @@ export default function Footer() {
                     </p>
                     <div className='flex items-center gap-4'>
                         <FooterLink
-                            href='https://github.com/TeaChoco/Vite-Extra-React-SSR-TypeScript'
+                            href='https://github.com/TeaChoco/Nest-Vite-React-TypeScript'
                             Icon={FaGithub}
                         >
                             GitHub
                         </FooterLink>
 
+                        <FooterLink href='https://docs.nestjs.com' Icon={SiNestjs}>
+                            Nest Docs
+                        </FooterLink>
                         <FooterLink href='https://vite.dev' Icon={FaRocket}>
                             Vite Docs
                         </FooterLink>

@@ -27,7 +27,7 @@ export class UserController {
         description: 'Get all users',
     })
     findAll(): Promise<(ResponseUserDto | null)[]> {
-        return this.userService.findAll();
+        return this.userService.findAll()
     }
 
     @Get('id/:id')

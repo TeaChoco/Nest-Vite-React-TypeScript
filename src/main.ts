@@ -90,7 +90,7 @@ async function bootstrap() {
             host,
             port,
             middlewareMode: true,
-            hmr: { server: httpServer },
+            hmr: { server: httpServer, host, port },
         },
     });
     app.use(vite.middlewares);

@@ -20,7 +20,7 @@ export class SigninResultDto {
         example: 'maxAge',
         description: 'Max age',
     })
-    maxAge: number;
+    maxAge!: number;
 
     @IsString()
     @IsOptional()
@@ -37,5 +37,5 @@ export class SigninResultDto {
         example: 'access_token',
         description: 'Access token',
     })
-    access_token: string;
+    access_token!: string;
 }

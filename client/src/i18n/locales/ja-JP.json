@@ -12,32 +12,45 @@
         "description": "NestJS、Vite、React 19、TypeScript、Tailwind CSS 4、i18n、Socket.io、MongoDB、Zustand を統合したプロダクション対応のフルスタック SSR テンプレート — すべて設定済みですぐに使用できます。",
         "features": "主な機能",
         "get_started": "始める",
-        "view_source": "ソースコード"
+        "view_source": "ソースコード",
+        "view_api": "API ドキュメント"
     },
     "features": {
-        "performance": {
-            "title": "React Router 7 SSR",
-            "description": "データ読み込み、レイアウトエンジン、ルートタイプ生成が統合された完全なサーバーサイドレンダリング（SSR）サポート。"
+        "nest": {
+            "title": "NestJS バックエンド",
+            "description": "依存性注入、デコレーター、強力な CLI を備えたモジュラーでスケーラブルなサーバーアーキテクチャ。"
         },
-        "routing": {
-            "title": "ルーティングとレイアウト",
-            "description": "入れ子になったレイアウト、動的な ':lang' ローカライズされたルーティングセグメント、クライアント/サーバーライフサイクルラッパー。"
+        "ssr": {
+            "title": "Vite SSR",
+            "description": "Vite のミドルウェアモードによるサーバーサイドレンダリング、StaticRouter で初期 HTML を生成、クライアントでは hydrateRoot が受け継ぎます。"
         },
-        "i18n": {
-            "title": "i18n URLルーティング",
-            "description": "堅牢な i18next バンドルを利用した、ロケールベースのルーティングの切り替えと検出（/en-US、/th-TH、/ja-JP）。"
+        "database": {
+            "title": "MongoDB + Mongoose",
+            "description": "Mongoose ODM を使用した NoSQL データベースで、スキーマバリデーション、クエリアルタイムデータ永続化を実現。"
         },
-        "theme": {
-            "title": "Tailwind CSS 4 とテーマ",
-            "description": "Tailwind v4 の CSS 変数とハイドレートされた Zustand の状態を利用した、モダンなダーク/ライトテーマの切り替え。"
+        "auth": {
+            "title": "認証",
+            "description": "Passport.js を使用した安全な認証。JWT、ローカル、Google OAuth 戦略と Cookie ベースのセッションをサポート。"
         },
         "socket": {
-            "title": "リアルタイム Socket.io",
-            "description": "アクティブユーザー数とライブソケットステータスを表示する双方向のリアルタイムクライアントサーバーイベント。"
+            "title": "Socket.io",
+            "description": "NestJS Gateway 統合と自動再接続を備えた、リアルタイム双方向イベントベース通信。"
         },
-        "state": {
-            "title": "Zustand と 3D グラフィックス",
-            "description": "React Three Fiber を使用した応答性の高い WebGL 3D シーンと組み合わせた軽量グローバル状態マネージャー。"
+        "i18n": {
+            "title": "国際化",
+            "description": "i18next による多言語サポート、Cookie ベースの検出、サーバーサイド言語レンダリング。"
+        },
+        "theme": {
+            "title": "テーマシステム",
+            "description": "Zustand 永続化、Cookie 同期、SSR 対応のクラス切り替えによるダーク/ライトテーマ。"
+        },
+        "swagger": {
+            "title": "Swagger API ドキュメント",
+            "description": "Swagger UI による自動生成インタラクティブ API ドキュメントと複数のテーマオプション。"
+        },
+        "typescript": {
+            "title": "TypeScript",
+            "description": "共有型、DTO、厳格なコンパイラオプションによるクライアントとサーバー間のエンドツーエンド型安全性。"
         }
     },
     "about": {

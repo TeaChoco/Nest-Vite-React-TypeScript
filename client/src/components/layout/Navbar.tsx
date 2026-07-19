@@ -56,7 +56,7 @@ export default function Navbar() {
                 <div className='flex h-16 items-center justify-between'>
                     <Link to='/' className='flex items-center gap-3 group'>
                         <div className='flex h-9 w-9 items-center justify-center rounded-xl bg-linear-to-br from-primary to-secondary shadow-lg shadow-primary/25 transition-transform duration-300 group-hover:scale-110'>
-                            <span className='text-lg font-black text-primary-foreground'>V</span>
+                            <span className='text-lg font-black text-primary-foreground'>N</span>
                         </div>
                         <span className='text-lg font-bold tracking-tight text-surface-foreground hidden sm:block'>
                             Nest Vite

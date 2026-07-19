@@ -1,7 +1,9 @@
 // -Path: "Nest TypeScript/src/api/socket/socket.controller.ts"
+import { ApiTags } from '@nestjs/swagger';
 import { CACHE_MANAGER, type Cache } from '@nestjs/cache-manager';
 import { Controller, Get, Inject, Logger, Param } from '@nestjs/common';
 
+@ApiTags('API Socket')
 @Controller('api/socket')
 export class SocketController {
     private readonly logger = new Logger(SocketController.name);
@@ -18,13 +20,10 @@ export class SocketController {
         const primaryStore = Array.isArray(stores) ? stores[0] : stores;
         const cacheMap = primaryStore.store;
 
-        // ถ้า cacheMap เป็น Map ให้ใช้ for...of
         if (cacheMap instanceof Map) {
             for (const [key, value] of cacheMap.entries()) {
-                // key จะมี prefix 'keyv:' อยู่ข้างหน้า
-                // value มี structure: { value: any, expires: number }
-                const cleanKey = key.replace(/^keyv:/, ''); // ลบ prefix 'keyv:' ออก
-                allCacheData[cleanKey] = value.value; // ดึงเฉพาะ value ที่แท้จริง
+                const cleanKey = key.replace(/^keyv:/, '');
+                allCacheData[cleanKey] = value.value;
             }
         }
 

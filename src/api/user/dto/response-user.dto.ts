@@ -11,7 +11,7 @@ export class ResponseUserDto {
         example: '1234567890',
         description: 'User ID',
     })
-    userId: string;
+    userId!: string;
 
     @IsString()
     @ApiProperty({
@@ -29,7 +29,7 @@ export class ResponseUserDto {
         example: 'example@gmail.com',
         description: 'Email',
     })
-    email: string;
+    email!: string;
 
     @IsString()
     @ApiProperty({
@@ -38,16 +38,16 @@ export class ResponseUserDto {
         example: 'John Doe',
         description: 'First name',
     })
-    name: string;
+    name!: string;
 
     @IsString()
     @ApiProperty({
         type: String,
         required: false,
         example: 'https://example.com/profile.jpg',
-        description: 'Picture',
+        description: 'Avatar',
     })
-    picture?: string;
+    avatar?: string;
 
     @IsEnum(() => Role)
     @ApiProperty({
@@ -56,7 +56,7 @@ export class ResponseUserDto {
         example: 'admin',
         description: 'Role',
     })
-    role: Role;
+    role!: Role;
 
     @IsDate()
     @ApiProperty({

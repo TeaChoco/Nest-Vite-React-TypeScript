@@ -3,11 +3,13 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import viteLogo from '~/assets/vite.svg';
+import nestLogo from '~/assets/nestjs.svg';
 import reactLogo from '~/assets/react.svg';
 import Badge from '~/components/custom/Badge';
 import { SiTypescript } from 'react-icons/si';
 import { useTranslation } from 'react-i18next';
 import Button from '~/components/custom/Button';
+import { version } from '../../../../package.json';
 
 export default function HomeHero() {
     const { t } = useTranslation();
@@ -27,10 +29,17 @@ export default function HomeHero() {
                 className='mx-auto max-w-6xl px-4 sm:px-6 text-center'
             >
                 <Badge variant='info' className='mb-6'>
-                    ⚡ Vite + React + TypeScript
+                    ⚡ Nest + Vite + React + TypeScript
+                    <span className='ml-2 text-xs opacity-70 font-mono'>v{version}</span>
                 </Badge>
 
                 <div className='flex items-center justify-center gap-6 mb-8'>
+                    <img
+                        src={nestLogo}
+                        alt='Nest logo'
+                        className='h-16 w-16 drop-shadow-lg'
+                    />
+                    <span className='text-4xl text-surface-muted font-light'>+</span>
                     <img
                         src={viteLogo}
                         alt='Vite logo'
@@ -63,6 +72,11 @@ export default function HomeHero() {
                             {t('home.get_started')}
                         </Button>
                     </Link>
+                    <a href='/api'>
+                        <Button size='lg' variant='surface'>
+                            {t('home.view_api')}
+                        </Button>
+                    </a>
                     <a
                         href='https://github.com/TeaChoco/Nest-Vite-React-TypeScript'
                         target='_blank'

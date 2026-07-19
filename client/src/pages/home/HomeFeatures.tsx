@@ -1,17 +1,30 @@
 // -Path: 'Vite-React-TypeScript/src/pages/home/HomeFeatures.tsx'
+import {
+    FaBolt,
+    FaCode,
+    FaGlobe,
+    FaServer,
+    FaPalette,
+    FaDatabase,
+    FaFileContract,
+    FaCubesStacked,
+    FaShieldHalved,
+} from 'react-icons/fa6';
 import { motion } from 'framer-motion';
 import Card from '~/components/custom/Card';
 import Badge from '~/components/custom/Badge';
 import { useTranslation } from 'react-i18next';
-import { FaBolt, FaGlobe, FaRoute, FaPalette, FaCubesStacked, FaServer } from 'react-icons/fa6';
 
 const features = [
-    { key: 'ssr', icon: <FaServer className='w-5 h-5' /> },
-    { key: 'routing', icon: <FaRoute className='w-5 h-5' /> },
+    { key: 'nest', icon: <FaServer className='w-5 h-5' /> },
+    { key: 'ssr', icon: <FaCubesStacked className='w-5 h-5' /> },
+    { key: 'typescript', icon: <FaCode className='w-5 h-5' /> },
+    { key: 'database', icon: <FaDatabase className='w-5 h-5' /> },
+    { key: 'auth', icon: <FaShieldHalved className='w-5 h-5' /> },
+    { key: 'socket', icon: <FaBolt className='w-5 h-5' /> },
     { key: 'i18n', icon: <FaGlobe className='w-5 h-5' /> },
     { key: 'theme', icon: <FaPalette className='w-5 h-5' /> },
-    { key: 'socket', icon: <FaBolt className='w-5 h-5' /> },
-    { key: 'state', icon: <FaCubesStacked className='w-5 h-5' /> },
+    { key: 'swagger', icon: <FaFileContract className='w-5 h-5' /> },
 ] as const;
 
 export default function HomeFeatures() {

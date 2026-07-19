@@ -7,13 +7,13 @@ import { ApiMetaDto } from '../../../types/dto';
 export class CreateImgDto extends ApiMetaDto {
     @IsString()
     @ApiProperty()
-    name: string;
+    name!: string;
 
     @IsString()
     @ApiProperty()
-    mimetype: string;
+    mimetype!: string;
 
     @Type(() => Buffer)
     @ApiProperty()
-    data: Buffer;
+    data!: Buffer;
 }

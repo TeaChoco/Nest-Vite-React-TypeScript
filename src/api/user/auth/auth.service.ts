@@ -81,7 +81,7 @@ export class AuthService {
             googleId: userDB.googleId,
             email: userDB.email,
             name: userDB.name,
-            picture: userDB.picture,
+            avatar: userDB.avatar,
             role: userDB.role,
             expiresAt,
             createdAt: userDB.createdAt,
@@ -100,7 +100,7 @@ export class AuthService {
             name: user.name,
             password: '',
             role: user.role,
-            picture: user.picture,
+            avatar: user.avatar,
             lastLoginAt: new Date(),
         };
         const newUser = new this.userModel(newUserData);

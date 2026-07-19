@@ -1,10 +1,11 @@
 // -Path: "Nest TypeScript/src/api/img/img.service.ts"
 import type { Model } from 'mongoose';
+import { ApiService } from '../api.service';
 import type { Auth } from '../../types/auth';
 import { nameDB } from '../../hooks/mongodb';
 import { InjectModel } from '@nestjs/mongoose';
-import { ApiService } from '../api.service';
 import { Injectable, Logger } from '@nestjs/common';
+import type { MulterFile } from '../../types/multer';
 import type { CreateImgDto } from './dto/create-img.dto';
 import type { UpdateImgDto } from './dto/update-img.dto';
 import type { ResponseImgDto } from './dto/response-img.dto';
@@ -26,7 +27,7 @@ export class ImgService {
         private readonly imageModel: Model<Image>,
     ) {}
 
-    async create(auth: Auth, file: Express.Multer.File) {
+    async create(auth: Auth, file: MulterFile) {
         const data: CreateImgDto = {
             data: file.buffer,
             name: file.originalname,
@@ -55,7 +56,7 @@ export class ImgService {
         return await this.imageModel.findById(id);
     }
 
-    async update(auth: Auth, id: string, data: UpdateImgDto, file?: Express.Multer.File) {
+    async update(auth: Auth, id: string, data: UpdateImgDto, file?: MulterFile) {
         const image = await this.imageModel.findById(id);
         const currentData = await this.apiService.findOne(auth, image);
         const updateData: UpdateImgDto = { ...data };

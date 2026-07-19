@@ -11,7 +11,7 @@ export class CreateUserDto {
         example: '1234567890',
         description: 'Google ID',
     })
-    googleId: string;
+    googleId!: string;
 
     @IsString()
     @ApiProperty({
@@ -20,7 +20,7 @@ export class CreateUserDto {
         example: 'test@gmail.com',
         description: 'Email',
     })
-    email: string;
+    email!: string;
 
     @IsString()
     @ApiProperty({
@@ -29,16 +29,16 @@ export class CreateUserDto {
         example: 'John Doe',
         description: 'Name',
     })
-    name: string;
+    name!: string;
 
     @IsString()
     @ApiProperty({
         type: String,
         required: true,
         example: 'https://example.com/profile.jpg',
-        description: 'Profile picture URL',
+        description: 'Profile avatar URL',
     })
-    picture: string;
+    avatar!: string;
 
     @IsEnum(Role)
     @ApiProperty({
@@ -47,7 +47,7 @@ export class CreateUserDto {
         example: Role.USER,
         description: 'Role',
     })
-    role: Role;
+    role!: Role;
 
     @IsNumber()
     @ApiProperty({
@@ -56,7 +56,7 @@ export class CreateUserDto {
         example: 1633036800,
         description: 'Last login timestamp',
     })
-    lastLoginAt: number;
+    lastLoginAt!: number;
 }
 
 export class Tokens {
@@ -67,7 +67,7 @@ export class Tokens {
         example: 1633036800,
         description: 'Expires at timestamp',
     })
-    expiresAt: number;
+    expiresAt!: number;
 
     @IsString()
     @ApiProperty({
@@ -76,7 +76,7 @@ export class Tokens {
         example: 'access-token-12345',
         description: 'Access token',
     })
-    accessToken: string;
+    accessToken!: string;
 
     @IsString()
     @ApiProperty({
@@ -85,7 +85,7 @@ export class Tokens {
         example: 'refresh-token-12345',
         description: 'Refresh token',
     })
-    refreshToken: string;
+    refreshToken!: string;
 }
 
 export type UserType = CreateUserDto & Tokens;

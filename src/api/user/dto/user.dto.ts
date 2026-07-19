@@ -12,7 +12,7 @@ export class UserLoginDto {
         example: 'test@gmail.com',
         default: 'test@gmail.com',
     })
-    readonly email: string;
+    readonly email!: string;
 
     @IsString()
     @ApiProperty({
@@ -22,7 +22,7 @@ export class UserLoginDto {
         example: 'password',
         default: 'password',
     })
-    readonly password: string;
+    readonly password!: string;
 }
 
 export class ReqUserDto {
@@ -33,7 +33,7 @@ export class ReqUserDto {
         example: '1234567890',
         description: 'User ID',
     })
-    readonly userId: string;
+    readonly userId!: string;
 
     @IsString()
     @ApiProperty({
@@ -51,7 +51,7 @@ export class ReqUserDto {
         example: 'example@gmail.com',
         description: 'Email',
     })
-    readonly email: string;
+    readonly email!: string;
 
     @IsString()
     @ApiProperty({
@@ -60,16 +60,16 @@ export class ReqUserDto {
         example: 'John Doe',
         description: 'Name',
     })
-    readonly name: string;
+    readonly name!: string;
 
     @IsString()
     @ApiProperty({
         type: String,
         required: false,
         example: 'https://example.com/profile.jpg',
-        description: 'Picture',
+        description: 'avatar',
     })
-    readonly picture?: string;
+    readonly avatar?: string;
 
     @IsEnum(Role)
     @ApiProperty({
@@ -78,7 +78,7 @@ export class ReqUserDto {
         example: 'admin',
         description: 'Role',
     })
-    readonly role: Role;
+    readonly role!: Role;
 
     @IsDate()
     @ApiProperty({
@@ -105,7 +105,7 @@ export class ReqUserDto {
         example: '2022-01-01',
         description: 'Expires at',
     })
-    readonly expiresAt: Date;
+    readonly expiresAt!: Date;
 
     @IsDate()
     @ApiProperty({
@@ -114,7 +114,7 @@ export class ReqUserDto {
         example: '2022-01-01',
         description: 'Last login at',
     })
-    readonly lastLoginAt: Date;
+    readonly lastLoginAt!: Date;
 }
 
 export class UserJWTPayload {
@@ -125,7 +125,7 @@ export class UserJWTPayload {
         example: '1234567890',
         description: 'User ID',
     })
-    readonly userId: string;
+    readonly userId!: string;
 
     @IsString()
     @ApiProperty({
@@ -143,7 +143,7 @@ export class UserJWTPayload {
         example: 'example@gmail.com',
         description: 'Email',
     })
-    readonly email: string;
+    readonly email!: string;
 
     @IsString()
     @ApiProperty({
@@ -152,16 +152,16 @@ export class UserJWTPayload {
         example: 'John Doe',
         description: 'Name',
     })
-    readonly name: string;
+    readonly name!: string;
 
     @IsString()
     @ApiProperty({
         type: String,
         required: false,
         example: 'John',
-        description: 'Picture',
+        description: 'avatar',
     })
-    readonly picture?: string;
+    readonly avatar?: string;
 
     @IsEnum(Role)
     @ApiProperty({
@@ -170,7 +170,7 @@ export class UserJWTPayload {
         example: 'admin',
         description: 'Role',
     })
-    readonly role: Role;
+    readonly role!: Role;
 
     @IsString()
     @ApiProperty({
@@ -197,7 +197,7 @@ export class UserJWTPayload {
         example: '2022-01-01',
         description: 'Expires at',
     })
-    readonly expiresAt: string;
+    readonly expiresAt!: string;
 
     @IsString()
     @ApiProperty({
@@ -206,7 +206,7 @@ export class UserJWTPayload {
         example: '2022-01-01',
         description: 'Last login at',
     })
-    readonly lastLoginAt: string;
+    readonly lastLoginAt!: string;
 
     @IsNumber()
     @ApiProperty({
@@ -215,7 +215,7 @@ export class UserJWTPayload {
         example: 1,
         description: 'IAT',
     })
-    readonly iat: number;
+    readonly iat!: number;
 
     @IsNumber()
     @ApiProperty({
@@ -224,5 +224,5 @@ export class UserJWTPayload {
         example: 1,
         description: 'EXP',
     })
-    readonly exp: number;
+    readonly exp!: number;
 }

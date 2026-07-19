@@ -20,7 +20,7 @@ export class User {
     name: string;
 
     @Prop()
-    picture?: string;
+    avatar?: string;
 
     @Prop({ required: true })
     role: Role;

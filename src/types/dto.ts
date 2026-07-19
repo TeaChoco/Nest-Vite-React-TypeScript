@@ -10,7 +10,7 @@ export class ApiMetaDto {
         example: '123456789',
         description: 'ID',
     })
-    _id: string;
+    _id!: string;
 
     @IsString()
     @ApiProperty({
@@ -18,7 +18,7 @@ export class ApiMetaDto {
         example: '123456789',
         description: 'User ID',
     })
-    userId: string;
+    userId!: string;
 
     @IsNumber()
     @ApiProperty({
@@ -26,7 +26,7 @@ export class ApiMetaDto {
         example: 1672236000000,
         description: 'Created At',
     })
-    createdAt: number;
+    createdAt!: number;
 
     @IsNumber()
     @ApiProperty({
@@ -34,7 +34,7 @@ export class ApiMetaDto {
         example: 1672236000000,
         description: 'Updated At',
     })
-    updatedAt: number;
+    updatedAt!: number;
 
     @IsString()
     @ApiProperty({
@@ -42,7 +42,7 @@ export class ApiMetaDto {
         example: '123456789',
         description: 'Created By',
     })
-    createdBy: string;
+    createdBy!: string;
 
     @IsString()
     @ApiProperty({
@@ -50,7 +50,7 @@ export class ApiMetaDto {
         example: '123456789',
         description: 'Updated By',
     })
-    updatedBy: string;
+    updatedBy!: string;
 
     @IsNumber()
     @ApiProperty({
@@ -58,18 +58,18 @@ export class ApiMetaDto {
         example: 0,
         description: 'Version',
     })
-    __v: number;
+    __v!: number;
 }
 
 export class ApiMetaSchema {
     @Prop({ type: String, required: true })
-    userId: string;
+    userId!: string;
 
     @Prop({ type: String, required: true })
-    createdBy: string;
+    createdBy!: string;
 
     @Prop({ type: String, required: true })
-    updatedBy: string;
+    updatedBy!: string;
 }
 
 export type ApiOutMetaSchema<Schema> = Omit<Schema, keyof ApiMetaSchema>;
