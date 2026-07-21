@@ -7,7 +7,7 @@
         "threejs": "Three.js"
     },
     "home": {
-        "title": "Nest + Vite + React TypeScript",
+        "title": "Nest.js Vite React TypeScript",
         "subtitle": "เทมเพลต Full-Stack SSR",
         "description": "เทมเพลต Full-Stack SSR พร้อมใช้งาน ประกอบด้วย NestJS, Vite, React 19, TypeScript, Tailwind CSS 4, i18n, Socket.io, MongoDB และ Zustand — ตั้งค่าพร้อมใช้ทั้งหมด",
         "features": "ฟีเจอร์",

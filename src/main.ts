@@ -142,14 +142,13 @@ async function bootstrap() {
 
     console.log('\n');
     Logger.debug(
-        `${chalk.hex('#ff69B4')('Nest TypeScript')} by ${chalk.bold(chalk.blue('TeaChoco'))} ${chalk.gray(`ready in ${Date.now() - time} ms`)}\n`,
+        `[${chalk.hex('#E0234E')('Nest')} ${chalk.hex('#646CFF')('Vite')} ${chalk.hex('#61DAFB')('React')} ${chalk.hex('#3178C6')('TypeScript')}] by ${chalk.bold(chalk.blue('TeaChoco'))} ${chalk.gray(`ready in ${Date.now() - time} ms`)}\n`,
     );
     Logger.debug(`🚀 Local: ${chalk.cyan(await app.getUrl())}`);
     addresses.forEach((addr) =>
         Logger.debug(`🌐 Network: ${chalk.cyan(`http://${addr}:${port}`)}`),
     );
     Logger.debug(`📄 API Docs: ${chalk.cyan(`${await app.getUrl()}/api`)}`);
-    Logger.debug(`🌐 Client Origin: ${chalk.cyan(VITE_URL)}`);
     Logger.debug(
         `🔴 Allowed Origins: ${secureService
             .getAllowedUrls()

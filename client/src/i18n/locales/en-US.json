@@ -7,7 +7,7 @@
         "threejs": "Three.js"
     },
     "home": {
-        "title": "Nest + Vite + React TypeScript",
+        "title": "Nest.js Vite React TypeScript",
         "subtitle": "Full-Stack SSR Template",
         "description": "A production-ready full-stack SSR template with NestJS, Vite, React 19, TypeScript, Tailwind CSS 4, i18n, Socket.io, MongoDB, and Zustand — all pre-configured and ready to go.",
         "features": "Features",

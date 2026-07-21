@@ -7,7 +7,7 @@
         "threejs": "Three.js"
     },
     "home": {
-        "title": "Nest + Vite + React TypeScript",
+        "title": "Nest.js Vite React TypeScript",
         "subtitle": "フルスタック SSR テンプレート",
         "description": "NestJS、Vite、React 19、TypeScript、Tailwind CSS 4、i18n、Socket.io、MongoDB、Zustand を統合したプロダクション対応のフルスタック SSR テンプレート — すべて設定済みですぐに使用できます。",
         "features": "主な機能",

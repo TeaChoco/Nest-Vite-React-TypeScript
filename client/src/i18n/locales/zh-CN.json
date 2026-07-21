@@ -7,7 +7,7 @@
         "threejs": "Three.js"
     },
     "home": {
-        "title": "Nest + Vite + React TypeScript",
+        "title": "Nest.js Vite React TypeScript",
         "subtitle": "全栈 SSR 模板",
         "description": "一个生产就绪的全栈 SSR 模板，集成了 NestJS、Vite、React 19、TypeScript、Tailwind CSS 4、i18n、Socket.io、MongoDB 和 Zustand — 全部预配置完毕，开箱即用。",
         "features": "主要特性",

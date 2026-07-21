@@ -1,8 +1,8 @@
 ﻿//-Path: "Vite-React-TypeScript/src/components/layout/Footer.tsx"
+import { SiNestjs } from 'react-icons/si';
 import { useTranslation } from 'react-i18next';
 import type { IconType } from 'react-icons/lib';
 import { FaGithub, FaBook, FaRocket } from 'react-icons/fa';
-import { SiNestjs } from 'react-icons/si';
 
 function FooterLink({
     href,

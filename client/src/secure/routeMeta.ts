@@ -1,5 +1,4 @@
-﻿// -Path: 'Vite-Extra-React-SSR-TypeScript/src/data/routeMeta.ts"
-import env from "./env";
+﻿import env from "./env";
 
 export interface RouteMeta {
     title: string;
@@ -13,39 +12,53 @@ export type RouteMetaMap = { default: RouteMeta } & Record<string, Partial<Route
 
 export const routeMetaMap: RouteMetaMap = {
     default: {
-        title: 'Vite Extra React SSR TypeScript',
+        title: 'Nest Vite React TypeScript',
         description:
-            'Production-ready Vite + React SSR template with TypeScript, Tailwind CSS, i18next, Zustand, and Socket.io',
+            'Full-stack monorepo starter with NestJS, Vite-powered React SSR, MongoDB, Socket.io, Passport auth, and i18n',
         keywords: [
             'TeaChoco',
             'Template',
+            'TypeScript',
+            'Nest.js',
+            'Nestjs',
+            'Nest',
             'Vite',
+            'React.js',
+            'Reactjs',
             'React',
             'SSR',
-            'TypeScript',
             'Tailwind CSS',
             'i18next',
             'Zustand',
             'Socket.io',
+            'MongoDB',
+            'Passport',
+            'OAuth',
+            'JWT',
+            'Three.js',
         ],
-        author: 'Vite Extra React SSR',
-        image: '/vite-extra-react-ssr-ts.png',
+        author: 'TeaChoco',
+        image: '/nest-vite-react-ts.svg',
     },
     '/': {
-        title: 'Vite Extra React SSR TypeScript',
+        title: 'Nest Vite React TypeScript',
         description:
-            'Production-ready Vite + React SSR template with TypeScript, Tailwind CSS, i18next, Zustand, and Socket.io',
+            'Full-stack monorepo starter with NestJS, Vite-powered React SSR, MongoDB, Socket.io, Passport auth, and i18n',
     },
     '/about': {
-        title: 'About — Vite Extra React SSR',
-        description: 'Explore the architecture and tech stack behind this SSR template',
+        title: 'About — Nest Vite React TypeScript',
+        description: 'Explore the architecture and tech stack behind this full-stack monorepo starter',
     },
-    '/three': {
-        title: 'Three.js — Vite Extra React SSR',
+    '/auth': {
+        title: 'Auth — Nest Vite React TypeScript',
+        description: 'Login and register with email/password or Google OAuth',
+    },
+    '/threejs': {
+        title: 'Three.js — Nest Vite React TypeScript',
         description: 'Interactive 3D scene using Three.js with React Three Fiber',
     },
     '/socket': {
-        title: 'Socket.io — Vite Extra React SSR',
+        title: 'Socket.io — Nest Vite React TypeScript',
         description: 'Real-time Socket.io integration with live player count',
     },
 };

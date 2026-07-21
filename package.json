@@ -36,6 +36,7 @@
 		"@react-three/drei": "^10.7.7",
 		"@react-three/fiber": "^9.6.1",
 		"@socket.io/admin-ui": "^0.5.1",
+		"@t3-oss/env-core": "^0.13.11",
 		"@tailwindcss/vite": "^4.3.2",
 		"@textea/json-viewer": "^4.0.1",
 		"argon2": "^0.44.0",
@@ -67,6 +68,7 @@
 		"swagger-themes": "^1.4.3",
 		"three": "^0.185.1",
 		"vite": "^8.1.5",
+		"zod": "^4.4.3",
 		"zustand": "^5.0.14"
 	},
 	"devDependencies": {
